@@ -1,0 +1,22 @@
+{
+  "tecnologia": {
+    "facil": ["web", "red", "chat", "app", "hilo", "cpu", "ram", "link", "blog", "wifi", "codigo", "virus", "robot", "redes"],
+    "dificil": ["algoritmo", "asincronia", "framework", "repositorio", "compilador", "criptografia", "microservicio", "backend", "frontend", "ciberseguridad", "hardware", "software", "protocolo", "terminal"]
+  },
+  "animales": {
+    "facil": ["perro", "gato", "vaca", "leon", "pato", "lobo", "mono", "oso", "pez", "rana", "tigre", "zorro", "lince", "jabalí"],
+    "dificil": ["ornitorrinco", "escarabajo", "murcielago", "hiena", "camaleon", "avestruz", "luciernaga", "hipopotamo", "chimpance", "salamandra", "armadillo", "cocodrilo", "tarantula", "mariposa"]
+  },
+  "paises": {
+    "facil": ["china", "mexico", "rusia", "peru", "italia", "japon", "egipto", "brasil", "canada", "francia", "chile", "india", "grecia", "cuba"],
+    "dificil": ["kazajistan", "azerbaiyan", "madagascar", "luxemburgo", "kirguistan", "uzbekistan", "groenlandia", "montenegro", "zimbabue", "eslovaquia", "montenegro", "macao", "andorra", "liechtenstein"]
+  },
+  "frutas": {
+    "facil": ["pera", "uvas", "coco", "pina", "kiwi", "higo", "mora", "lima", "fresa", "mango", "ciruela", "cereza", "sandia", "papaya"],
+    "dificil": ["frambuesa", "chirimoya", "granada", "maracuya", "arandano", "mandarina", "nectarina", "albaricoque", "carambola", "guanabana", "pitahaya", "guayaba", "zarzamora", "almendra"]
+  },
+  "programacion": {
+    "facil": ["java", "code", "loop", "python", "data", "html", "css", "null", "bool", "main", "array", "class", "error", "debug"],
+    "dificil": ["abstraccion", "polimorfismo", "herencia", "instancia", "decorador", "encapsulamiento", "iterador", "recursividad", "interfaz", "serializacion", "sobrecarga", "lambda", "callback", "clausura"]
+  }
+}

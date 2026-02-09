@@ -1,0 +1,92 @@
+{
+  "tecnologia": {
+    "facil": [
+      "la nube almacena datos",
+      "el sistema esta activo",
+      "la pantalla es tactil",
+      "el dispositivo se conecta",
+      "la bateria se agota",
+      "el programa se ejecuta"
+    ],
+    "dificil": [
+      "la arquitectura es distribuida",
+      "el cifrado protege la informacion",
+      "la latencia afecta al servicio",
+      "el sistema escala automaticamente",
+      "la virtualizacion ahorra recursos",
+      "el procesamiento es paralelo"
+    ]
+  },
+  "animales": {
+    "facil": [
+      "el caballo corre libre",
+      "la oveja come pasto",
+      "el burro carga peso",
+      "la gallina pone huevos",
+      "el conejo salta rapido",
+      "el cerdo duerme mucho"
+    ],
+    "dificil": [
+      "el narval vive en el artico",
+      "la mantis es sigilosa",
+      "el perezoso se mueve lento",
+      "la medusa no tiene cerebro",
+      "el okapi es reservado",
+      "la anaconda es enorme"
+    ]
+  },
+  "paises": {
+    "facil": [
+      "argentina tiene grandes llanuras",
+      "españa tiene mucha historia",
+      "alemania es industrial",
+      "portugal mira al atlantico",
+      "bolivia no tiene mar",
+      "uruguay es pequeno"
+    ],
+    "dificil": [
+      "filipinas tiene muchas islas",
+      "nepal esta en el himalaya",
+      "senegal esta en africa",
+      "croacia tiene costa adriatica",
+      "islandia es volcanica",
+      "corea del sur es tecnologica"
+    ]
+  },
+  "frutas": {
+    "facil": [
+      "la banana es amarilla",
+      "la manzana es crujiente",
+      "el melon es dulce",
+      "la naranja tiene jugo",
+      "el limon es acido",
+      "la manzana madura rapido"
+    ],
+    "dificil": [
+      "el rambután es exotico",
+      "la feijoa es aromatica",
+      "el mangostan es tropical",
+      "la acerola tiene vitamina c",
+      "el kumquat se come entero",
+      "la fruta del dragon es llamativa"
+    ]
+  },
+  "programacion": {
+    "facil": [
+      "el programa inicia",
+      "la variable cambia",
+      "el sistema compila",
+      "el metodo responde",
+      "el dato se guarda",
+      "la funcion retorna"
+    ],
+    "dificil": [
+      "el patron mejora el diseno",
+      "la concurrencia causa errores",
+      "el estado es inmutable",
+      "la dependencia se inyecta",
+      "el proceso es determinista",
+      "la memoria se optimiza"
+    ]
+  }
+}
